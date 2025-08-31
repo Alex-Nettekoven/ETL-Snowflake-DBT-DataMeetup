@@ -45,3 +45,4 @@ NIFI Flow data to ingest data to s3
 
 ![Alt text](./images/nifi_snow_to_s3.png?raw=true "Nifi architecture")
 
+
